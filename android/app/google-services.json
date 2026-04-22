@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "414541488152",
+    "firebase_url": "https://data-bc5c9-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "data-bc5c9",
+    "storage_bucket": "data-bc5c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:414541488152:android:3c45b64c85ea87fad9636d",
+        "android_client_info": {
+          "package_name": "com.example.porte_intelligente"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHRWSAww3sS45SzJbTuJkvsgkKTIa39-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
